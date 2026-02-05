@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TaskLite - To Do</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="style.css/style.css">
 </head>
 <body class="todo">
     <header class="header">
@@ -19,6 +19,39 @@
     </header>
     <main class="container">
         <h1 class="page-title">Задачи</h1>
+
+        <div class="form-add">
+              <input type="text" placeholder="Введите задачу" class="form-add__input">
+              <button class="form-add__button">Добавить</button>
+        </div>
+
+        <div class="toolbar">
+            <input class="toolbar__search" type="text" placeholder="Поиск задач..." />
+            <div class="tabs toolbar__tabs">
+                <button class="tabs__item tabs__item--active" type="button">Все</button>
+                <button class="tabs__item" type="button">Активные</button>
+                <button class="tabs__item" type="button">Завершённые</button>
+            </div>
+            <select class="toolbar__sort">
+                <option selected>Сначала старые</option>
+                <option>Сначала новые</option>
+            </select>
+        </div>
+
+        <div class="task">
+            <div class="task__content">
+                <div class="task__title">Пример задачи</div>
+                <div>26.09.2025, 15:49</div>
+            </div>
+            <div class="task__actions">
+                <button class="task__action task__action--edit">
+
+                </button>
+                <button class="task__action task__action--delete"></button>
+            </div>
+        </div>
     </main>
+
+    <script src="task.js"></script>
 </body>
 </html>
